@@ -3,10 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+    <title>Last Hope Tech Support</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <div class="title-row">
+        <img src="images/lhts-logo.png" alt="LHTS logo" class="logo">
+        <h1>Last Hope Tech Support</h1>
+        <img src="images/lhts-logo.png" alt="LHTS logo" class="logo">
+    </div>
+    
+    <div class="nav-buttons">
+        <a href="pages/lessons.html" class="lessons-button">Lessons</a>
+        <a href="pages/howtos.html" class="lessons-button">How-To's</a>
+        <a href="pages/about.html" class="lessons-button">About Us</a>
+        <a href="pages/contact.html" class="lessons-button">Contact</a>
+    </div>
+
+    <img src="images/lhts-logo.png" alt="LHTS logo" class="main-logo">
+    <p class="intro">Last Hope Tech Support is a team of trained IT technicians dedicated to helping people who aren't tech-savvy stay safe online. We focus on educating non-technical individuals across Colchester County, fixing common issues, and serving as a helpful, community-based resource with a lot to offer.</p>  
+
+        
+    <form class="contact-box" action="https://formsubmit.co/acharter@lhts.ca" method="POST">
+        <h2>Tell us what issue has you stumped</h2>
+
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="issue">What issue are you having? (please include as much detail as possible)</label>
+        <textarea id="issue" name="issue" rows="6" required></textarea>
+
+        <input type="hidden" name="_cc" value="abrenmer@lhts.ca">
+        <input type="hidden" name="_subject" value="New Get Help request - Last Hope Tech Support">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none">
+
+        <button type="submit">Submit</button>
+    </form>
 
 </body>
 </html>
