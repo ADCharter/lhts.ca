@@ -1,0 +1,153 @@
+body {
+    background-color: #F5F4ED;
+    color: #203550;
+    font-family: Georgia, 'Times New Roman', serif;
+    text-align: center;
+}
+
+h1 {
+    color: #203550;
+}
+
+p {
+    color: #4B6B57;
+    font-size: 1.2rem;
+}
+
+.title-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.logo {
+    height: 3rem;
+    width: auto;
+}
+
+.main-logo {
+    display: block;
+    height: 20rem;
+    width: auto;
+    margin: 2rem auto;
+}
+
+.tagline {
+    margin-top: -1rem;
+    font-style: italic;
+    color: #203550;
+}
+
+.page-heading {
+    color: #203550;
+    margin-bottom: 0;
+}
+
+.intro {
+    max-width: 40rem;
+    margin: 0 auto;
+}
+
+.nav-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin: 0.5rem 0 1.5rem;
+}
+
+.lessons-button {
+    display: inline-block;
+    margin: 0;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #FFFFFF;
+    background-color: #4B6B57;
+    border-radius: 0.4rem;
+    text-decoration: none;
+}
+
+.lessons-button:hover {
+    background-color: #203550;
+}
+
+.lesson-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+    gap: 1.5rem;
+    max-width: 50rem;
+    margin: 2rem auto;
+}
+
+.lesson-card {
+    padding: 2rem 1rem;
+    background-color: #FFFFFF;
+    border: 2px solid #88A47B;
+    border-radius: 0.75rem;
+}
+
+.lesson-card h2 {
+    color: #4B6B57;
+    margin: 0;
+}
+
+.contact-box {
+    max-width: 32rem;
+    margin: 0 auto 3rem;
+    padding: 2rem;
+    background-color: #FFFFFF;
+    border: 2px solid #88A47B;
+    border-radius: 0.75rem;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.contact-box h2 {
+    color: #203550;
+    text-align: center;
+    margin: 0 0 1rem;
+}
+
+.contact-box label {
+    color: #203550;
+    font-weight: bold;
+}
+
+.contact-box input,
+.contact-box textarea {
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 0.5rem;
+    border: 1px solid #A9BFA3;
+    border-radius: 0.4rem;
+    background-color: #F5F4ED;
+    color: #203550;
+    resize: vertical;
+}
+
+.contact-box input:focus,
+.contact-box textarea:focus {
+    outline: none;
+    border-color: #203550;
+}
+
+.contact-box button {
+    margin-top: 0.5rem;
+    padding: 0.75rem;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #FFFFFF;
+    background-color: #4B6B57;
+    border: none;
+    border-radius: 0.4rem;
+    cursor: pointer;
+}
+
+.contact-box button:hover {
+    background-color: #203550;
+}
